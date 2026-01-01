@@ -1,0 +1,20 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Project extras
+.vscode/
+.idea/
+.DS_Store
+npm-debug.log*
+package-lock.json
+videos/
+traces/
+report/
+coverage/
+.env
